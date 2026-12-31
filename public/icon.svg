@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Fueled By My Hyperfixation</title>
+  <rect width="512" height="512" rx="112" fill="#ff6b3d"/>
+  <path d="M56 512V284a200 200 0 0 1 400 0v228z" fill="#1f2348"/>
+  <g fill="none" stroke-width="44">
+    <path d="M96 284a160 160 0 0 1 80-138.6" stroke="#6fe0c4"/>
+    <path d="M187 140a160 160 0 0 1 138 0" stroke="#ffd02f"/>
+    <path d="M336 145.4a160 160 0 0 1 80 138.6" stroke="#ff4b5c"/>
+  </g>
+  <circle cx="208" cy="278" r="46" fill="#fff"/>
+  <circle cx="304" cy="278" r="46" fill="#fff"/>
+  <circle cx="224" cy="290" r="17" fill="#1f2348"/>
+  <circle cx="320" cy="290" r="17" fill="#1f2348"/>
+  <path d="M180 372h152a76 72 0 0 1-152 0z" fill="#fff"/>
+</svg>
