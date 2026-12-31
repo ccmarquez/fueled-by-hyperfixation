@@ -1,7 +1,7 @@
 import { useCallback, useState } from 'react';
 import Cake from './components/Cake';
 import GameTile, { type Showing } from './components/GameTile';
-import Gauge from './components/Gauge';
+import Maker from './components/Maker';
 import { BACKGROUND, QUICK } from './games';
 
 export default function App() {
@@ -18,7 +18,7 @@ export default function App() {
           </h1>
           <p>Stuff I couldn't stop making.</p>
         </div>
-        <Gauge />
+        <Maker />
       </header>
 
       <section className="quick">

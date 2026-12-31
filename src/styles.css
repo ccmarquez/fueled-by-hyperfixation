@@ -26,14 +26,12 @@ button { font: inherit; color: inherit; border: 0; padding: 0; background: none;
 
 /* ---------- Title ---------- */
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: end; gap: 1rem; padding: 0 var(--side); overflow: hidden; background: var(--orange); }
-.hero-text { align-self: center; padding: 4rem 0; }
+.hero-text { position: relative; z-index: 1; align-self: center; padding: 2rem 0 7.5rem; }
 h1 { font-size: 8.9vw; line-height: 0.88; letter-spacing: -0.045em; }
 h1 span { display: block; }
 .hero p { margin-top: 1.6rem; font-size: 1.6rem; font-weight: 700; line-height: 1.25; }
-.gauge { display: block; width: 100%; margin-top: 3rem; overflow: visible; }
-.mark { font-size: 40px; font-weight: 900; fill: #fff; text-anchor: middle; }
-.needle { animation: strain 0.5s ease-in-out infinite alternate; }
-@keyframes strain { from { rotate: -7deg; } to { rotate: 4deg; } }
+/* The desk runs on past the drawing, across the whole page. */
+.scene { display: block; width: 100%; margin-top: 2.4rem; overflow: visible; }
 
 /* ---------- Games ---------- */
 section { padding: 4.2rem var(--side) 4.6rem; }
@@ -78,10 +76,10 @@ section { padding: 4.2rem var(--side) 4.6rem; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .hero-text { padding: 3.4rem 0 0; }
   h1 { font-size: 14.6vw; }
-  .gauge { width: min(100%, 30rem); margin: 1.8rem auto 0; }
+  .scene { width: min(100%, 34rem); margin: 2.2rem auto 0; }
   .background .tile, .maker { grid-template-columns: minmax(0, 1fr); }
   .maker p:first-child { margin-top: 1.2rem; }
   .next { flex-direction: column; align-items: flex-start; }
   .background .tile { gap: 1.2rem; margin-top: 1.6rem; }
 }
-@media (prefers-reduced-motion: reduce) { .needle { animation: none; } .btn { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
